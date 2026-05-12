@@ -1,0 +1,14 @@
+aiogram
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+asyncpg
+pydantic
+pydantic-settings
+alembic
+python-multipart
+qrcode[pil]
+pillow
+jinja2
+aiosqlite
+python-dotenv
